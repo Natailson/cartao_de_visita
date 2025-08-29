@@ -1,0 +1,69 @@
+/* 1- Estilos da página geral*/
+/*primeira ação é criar um fundo para a página e centralizar o card*/
+body{
+    font-family: Arial, Helvetica, sans-serif; /*finte segura e limpa para o visual*/
+    background-color: #e0e0e0; /*cor cinza claro para o fundo da página*/
+    color: #333; /*cor ciza escuro para uar no texto padrão*/
+
+    /*Centralização do card na tela*/
+    display: flex;
+    justify-content: center; /*centraliza horizontalmente*/
+    align-items:center; /*centralização vertical*/
+    min-height: 100vh; /*ocupação do body e 100% da tela*/
+    margin: 0; /*remove as bordas padrões do body*/
+}
+
+/*2 Estilos do card*/
+.business-card{
+    /*--Dimensões do card--*/
+    width: 400px;
+
+    /*-- Modelo de caixa--*/
+   
+    padding: 30px;  /*espaçamento interno*/
+    border: 1px solid #cccccc; /*linha que desenha o cartão*/
+    background-color: #ffffff; /*fundo do cartão*/
+    border-radius: 10px; /*arredondamentos das bordas*/
+    box-shadow: 0 4px 8px rgba(0, 0, 0.1); /*sombreamneto ara efeito de profundidade*/
+    text-align: center; /*centralização do texto no card*/
+}
+
+/*3 Estilos para elementos do card*/
+.card-name{
+    font-size: 2rem; /*tamanho da grade do nome*/
+    color: #2c3e50; /*cor de destaque*/
+    margin-top: 0; /*remove a margem superior do nome*/
+    margin-bottom: 5px; /*pequeno espaçamento abaixo do nome*/
+}
+
+.card-title{
+    font-size: 1.1rem; /*tamanho menor do título*/
+    color: #7f8c8d; /* Cinza mais claro para o título*/
+    font-weight: 300; /*fonte mais leve*/
+    margin-top: 0; 
+    margin-bottom: 20px; /*espaço maior entre a linha divisória*/;
+}
+
+.card-divider{
+    border:  none; /*remove a borda padrão do <hr>*/
+    height: 1px; /*define altura da liomnha*/
+    background-color: #dddddd; /*cor da linha*/
+    margin: 0 auto 20px; /*centraliza alinha e da espaço abaixo*/
+    width: 80%; /*diminui o tamanho da linha*/
+}
+.card-contact{
+    font-size: 1rem; /*tamanho padrao do contato*/
+    color: #34495e; /*cor docontato escura*/
+    margin-bottom: 10px;
+}
+/*estilo do link do email*/
+.card-contact a{
+    text-decoration: none; /*remove o sublinhado do link*/
+    color: #3498db; /*indica que é um link clicável*/
+    transition: color 0.3s; /*mudança de cor ao passar o mouse no link*/
+}
+
+/*efeito ao passar o link no mouse*/
+.card-contact a:hoover{
+    color: #2980b9; /*escurece o link*/
+}
